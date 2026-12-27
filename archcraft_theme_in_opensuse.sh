@@ -1,8 +1,7 @@
 ## step 1 -- installing basic packages required 
 
 sudo zypper refresh
-sudo zypper install git curl unzip rofi \
-    papirus-icon-theme xfce4-panel-profiles
+sudo zypper install git curl unzip rofi papirus-icon-theme xfce4-panel-profiles
 
 
 ## note  picom nitrogen alacritty  are optional so you can add it or not 
